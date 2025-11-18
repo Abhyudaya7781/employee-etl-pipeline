@@ -1,0 +1,21 @@
+id,name,age,gender,department,job_title,salary,bonus,joined_on,last_promotion_date,performance_score,manager_id,employment_type,location,email,attrition,hire_source
+1,Alice Johnson,29,F,Sales,Account Executive,70000,5000,2019-02-01,2022-03-10,4,10,Full-time,Mumbai,alice.johnson@example.com,No,LinkedIn
+2,Bob Singh,34,M,Engineering,Software Engineer,95000,8000,2018-06-15,2021-05-20,5,11,Full-time,Ahmedabad,bob.singh@example.com,No,Referral
+3,Charlie Mehra,41,M,Engineering,Senior Engineer,130000,12000,2012-07-07,2019-06-30,3,11,Full-time,Gandhinagar,charlie.mehra@example.com,Yes,Job Portal
+4,David Patel,28,M,Engineering,Software Engineer,82000,4000,2020-01-20,2023-02-10,4,11,Full-time,Surat,david.patel@example.com,No,Campus
+5,Eva Kapoor,32,F,HR,HR Manager,78000,3000,2016-05-11,2020-08-15,5,12,Full-time,Ahmedabad,eva.kapoor@example.com,No,Referral
+6,Frank Verma,29,M,Sales,Account Executive,70000,4500,2019-02-01,2022-03-10,4,10,Full-time,Mumbai,frank.verma@example.com,No,LinkedIn
+7,Grace Rao,26,F,Marketing,Marketing Executive,54000,2000,2021-09-01,2022-12-01,3,13,Full-time,Surat,grace.rao@example.com,No,Campus
+8,Harish Kumar,38,M,Finance,Finance Analyst,88000,6000,2014-11-20,2018-11-20,4,14,Full-time,Ahmedabad,harish.kumar@example.com,Yes,Job Portal
+9,Isha Desai,30,F,Engineering,Data Scientist,120000,10000,2017-03-05,2021-03-05,5,11,Full-time,Gandhinagar,isha.desai@example.com,No,Referral
+10,Jayesh Shah,45,M,Sales,Sales Head,160000,20000,2010-01-12,2018-01-25,5,0,Full-time,Mumbai,jayesh.shah@example.com,No,Referral
+11,Kavita Nair,27,F,Customer Success,CS Executive,48000,1500,2022-06-01,,3,15,Full-time,Surat,kavita.nair@example.com,No,Campus
+12,Lalit Joshi,31,M,Engineering,DevOps Engineer,98000,7000,2019-04-22,2022-04-15,4,11,Full-time,Ahmedabad,lalit.joshi@example.com,No,Job Portal
+13,Maya Iyer,36,F,Product,Product Manager,140000,15000,2015-10-10,2019-09-01,4,16,Full-time,Gandhinagar,maya.iyer@example.com,No,Referral
+14,Nikhil Rao,24,M,Engineering,Intern,25000,0,2024-06-01,,2,11,Intern,Ahmedabad,nikhil.rao@example.com,No,Campus
+15,Om Prakash,50,M,Finance,CFO,300000,50000,2008-02-01,2016-02-01,5,0,Full-time,Mumbai,om.prakash@example.com,No,Referral
+16,Priya Singh,29,F,Marketing,Marketing Manager,90000,9000,2018-09-18,2021-09-18,4,13,Full-time,Surat,priya.singh@example.com,No,LinkedIn
+17,Quentin D'Souza,42,M,Engineering,Architect,170000,18000,2011-04-05,2017-04-05,5,11,Full-time,Gandhinagar,quentin.dsouza@example.com,No,Referral
+18,Rajesh Mehta,33,M,Sales,Account Executive,72000,4000,2019-11-11,2022-11-11,3,10,Full-time,Mumbai,rajesh.mehta@example.com,Yes,Job Portal
+19,Sana Khan,28,F,HR,HR Executive,52000,2000,2020-03-12,2022-03-12,3,12,Full-time,Surat,sana.khan@example.com,No,Campus
+20,Tanay Deshpande,37,M,Engineering,Team Lead,125000,11000,2013-12-03,2020-12-03,4,11,Full-time,Ahmedabad,tanay.deshpande@example.com,No,Referral
